@@ -47,7 +47,7 @@ test = [
 # 兼容性对照测试（tests/ 中的 importorskip）需要真实上游实现在场，
 # 否则 49 处契约断言会被静默跳过。pins 与 differential benchmark 一致。
 compat = [
-    "langgraph==1.2.11",
+    "langgraph==1.2.14",
     "langchain==1.4.4",
     "langchain-core>=1.6.9,<2",
     "langgraph-checkpoint-sqlite>=3.0",
